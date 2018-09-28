@@ -1,0 +1,1 @@
+Group of components to preview the results of the analysis.

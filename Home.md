@@ -5,13 +5,13 @@ I am glad you got to this page - hope you will find Guanaco helpful & fun to use
 ## Package structure ##
 Currently the components are divided into 10 categories, which cover different aspects of the analysis process. In the following sections members of each category are shortly introduced.
 
-[**Model**](https://github.com/PawelBee/Guanaco/wiki/Model)
-[**Components**](https://github.com/PawelBee/Guanaco/wiki/Components)
-[**Material**](https://github.com/PawelBee/Guanaco/wiki/Material)
-[**Library**](https://github.com/PawelBee/Guanaco/wiki/Library)
-[**Mesh**](https://github.com/PawelBee/Guanaco/wiki/Mesh)
-[**Boundary Conditions**](https://github.com/PawelBee/Guanaco/wiki/Boundary-conditions)
-[**Results**](https://github.com/PawelBee/Guanaco/wiki/Results)
-[**Util**](https://github.com/PawelBee/Guanaco/wiki/Util)
-[**Expert**](https://github.com/PawelBee/Guanaco/wiki/Expert)
-[**Info**](https://github.com/PawelBee/Guanaco/wiki/Info)
+[**Model**](https://github.com/PawelBee/Guanaco/wiki/Model)  
+[**Components**](https://github.com/PawelBee/Guanaco/wiki/Components)  
+[**Material**](https://github.com/PawelBee/Guanaco/wiki/Material)  
+[**Library**](https://github.com/PawelBee/Guanaco/wiki/Library)  
+[**Mesh**](https://github.com/PawelBee/Guanaco/wiki/Mesh)  
+[**Boundary Conditions**](https://github.com/PawelBee/Guanaco/wiki/Boundary-conditions)  
+[**Results**](https://github.com/PawelBee/Guanaco/wiki/Results)  
+[**Util**](https://github.com/PawelBee/Guanaco/wiki/Util)  
+[**Expert**](https://github.com/PawelBee/Guanaco/wiki/Expert)  
+[**Info**](https://github.com/PawelBee/Guanaco/wiki/Info)  

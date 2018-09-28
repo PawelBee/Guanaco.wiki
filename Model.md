@@ -1,6 +1,5 @@
 Group of components to build, preview and run the model.
 
-| First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |

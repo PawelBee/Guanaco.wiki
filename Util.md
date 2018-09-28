@@ -1,0 +1,1 @@
+Group of auxiliary components making user’s life easier.

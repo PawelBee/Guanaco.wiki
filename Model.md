@@ -1,19 +1,7 @@
 Group of components to build, preview and run the model.
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 ### BuildModel ###
 Build a model based on the building components.  
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
 
 | Name | name of the model | 
 Directory	–	directory to store the model, temp directory used if empty

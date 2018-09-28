@@ -1,8 +1,15 @@
+
+***
 Group of components to build, preview and run the model.
 
 ### BuildModel ###
-Build a model based on the building components.
-Name	–	name of the model
+Build a model based on the building components.  
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+| Name | name of the model | 
 Directory	–	directory to store the model, temp directory used if empty
 Components	–	components of which the model consists
 Tolerance	–	distance tolerance for definition of mesh and boundary conditions
@@ -34,4 +41,3 @@ Run	–	calculations start then true
 Model	–	model to be solved
 Nonlinear	–	run nonlinear analysis if true
 Threads	–	maximum number of threads to be used by CalculiX
-

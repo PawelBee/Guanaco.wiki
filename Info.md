@@ -1,0 +1,1 @@
+Contains basic information about the libraries used by Guanaco.

@@ -1,0 +1,3 @@
+## Welcome! ##
+
+I am glad you got to this page - hope you will find it helpful & fun to use (and possibly develop!) Guanaco. The current version of the plugin as well as the manual should be considered as a cornerstone for future development, both in terms of engineering as well as programming. The external software used by the package (CalculiX, Gmsh) is well documented, at least basic familiarity with the way each of them works is strongly recommended before jumping into Guanaco world.

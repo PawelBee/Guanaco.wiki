@@ -1,0 +1,1 @@
+Group of components responsible for meshing of the geometry and manipulating the resultant mesh.

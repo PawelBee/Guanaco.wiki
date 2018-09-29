@@ -32,7 +32,7 @@ Preview the model.
 ![ModelPreview](https://github.com/PawelBee/Guanaco/blob/master/Wiki/Images/Model/ModelPreview.png)
 
 ### CCXSolveModel ###
-Solve the model with the use of CalculiX.
+Run the model with the use of CalculiX.
 
 	Run			–	calculations start then true
 	Model			–	model to be solved

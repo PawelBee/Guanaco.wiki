@@ -4,3 +4,6 @@ I am glad you got to this page - hope you will find Guanaco helpful & fun to use
 
 ## Package structure ##
 Currently the components are divided into 10 categories, which cover different aspects of the analysis process. Members of each category are shortly introduced in the sections available to on the right pane.
+
+## Examples ##
+Example files are located [here](https://github.com/PawelBee/Guanaco/tree/master/Examples).

@@ -35,7 +35,7 @@ A dropdown to choose the preferred shape of an element (tri/quad).
 ![Element2DShape](https://github.com/PawelBee/Guanaco/blob/master/Wiki/Images/Mesh/Element2DShape.png)
 
 ### ToGHMesh ###
-Convert the Guanaco mesh to Grasshopper mesh format. Note that this leads to losing 2nd order elements as well as all other information that does not define the topology of the elements.
+Convert the Guanaco mesh to Grasshopper mesh & curve format. Note that this leads to losing 2nd order elements as well as all other information that does not define the topology of the elements.
 
 	GCOMesh			–	Guanaco mesh to be converted to Grasshopper type
 

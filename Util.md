@@ -32,14 +32,14 @@ Split a generic .NET list into separate objects.
 ![SplitGenericList](https://github.com/PawelBee/Guanaco/blob/master/Wiki/Images/Util/SplitGenericList.png)
 
 ### CCXPath ###
-Set the path to the CalculiX executable. If not set on a canvas, a default Guanaco location is being used.
+Set the path to the CalculiX executable. If not set on a canvas, a default Guanaco location in Grasshopper library folder is being used.
 
 	Path			–	path to be used
 
 ![CCXPath](https://github.com/PawelBee/Guanaco/blob/master/Wiki/Images/Util/CCXPath.png)
 
 ### GmshPath ###
-Set the path to the Gmsh executable. If not set on a canvas, a default Guanaco location is being used.
+Set the path to the Gmsh executable. If not set on a canvas, a default Guanaco location in Grasshopper library folder is being used.
 
 	Path			–	path to be used
 
